@@ -1,0 +1,77 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: µVision V5.35.0.0
+Copyright (C) 2021 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 123 123, 123, LIC=TIVNB-2HA2Q-74FS0-B9BGY-4LU2H-XGC8S
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.35.0.2
+Toolchain Path:  C:\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARM.DLL V5.35.0.0
+Dialog DLL:      DARMP3.DLL 
+<h2>Project:</h2>
+C:\Users\52557\OneDrive\HIMATECH\HorseWellbeing\BK3633_DesignKit_V06_220F - Copy\projects\app_gatt_all_roles\prj3633.uvproj
+Project File Date:  06/26/2023
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'C:\Keil_v5\ARM\ARMCC\Bin'
+Build target 'Target1'
+compiling gpio.c...
+compiling system.c...
+app\src\system.c(365): warning:  #167-D: argument of type "DWORD *" is incompatible with parameter of type "UINT *"
+  				res = f_read(fp,dat_buff,PACKET_TOL_LEN,&nbytes);
+app\src\system.c(302): warning:  #550-D: variable "pch"  was set but never used
+  	char *pch = NULL;
+app\src\system.c: 2 warnings, 0 errors
+compiling aon_rtc.c...
+compiling driver_timer.c...
+..\..\src\driver\timer\driver_timer.c(82): warning:  #177-D: function "sdmmc_timer_cb"  was declared but never referenced
+  static void sdmmc_timer_cb(void)
+..\..\src\driver\timer\driver_timer.c(60): warning:  #177-D: function "atcommand_delay_timer_cb"  was declared but never referenced
+  static void atcommand_delay_timer_cb(void)
+..\..\src\driver\timer\driver_timer.c: 2 warnings, 0 errors
+compiling main.c...
+app\src\main.c(376): warning:  #223-D: function "clear_uart_buffer" declared implicitly
+  						clear_uart_buffer();
+app\src\main.c(451): warning:  #188-D: enumerated type mixed with another type
+  						res = http_upd_rsp - 0x64;
+app\src\main.c(611): warning:  #159-D: declaration is incompatible with previous "clear_uart_buffer"  (declared at line 376)
+  		extern void clear_uart_buffer(void);
+app\src\main.c: 3 warnings, 0 errors
+linking...
+..\..\src\system\all_roles_app_link_1.txt(60): warning: L6314W: No section matches pattern *(ke_heap).
+Program Size: Code=64932 RO-data=4140 RW-data=452 ZI-data=44688  
+Finished: 0 information, 1 warning and 0 error messages.
+After Build - User command #1: fromelf --bin --output .\output\app\bk3633_app.bin .\obj\bk3633_app.axf
+After Build - User command #2: .\output\translate.bat
+C:\Users\52557\OneDrive\HIMATECH\HorseWellbeing\BK3633_DesignKit_V06_220F - Copy\projects\app_gatt_all_roles>.\output\BinConvert  -oad .\output\boot\bk3633_boot.bin  .\output\stack\bk3633_stack.bin  .\output\app\bk3633_app.bin -m 0x1f00 -l 0x2c400-v 0x00022 -rom_v 0x000F -e 00000000 00000000 00000000 00000000 
+you do not appoint version information default:0x847
+cmd_bin_oad.stack_file_addr :0x1f00
+binary version hex:0x847; dec:2119
+Arm Image Binary will be converted to OAD format binary file.....
+cmd_bin_oad.stack_file_addr=1f00
+boot_bin_len=167c
+add stack bin start
+        Encrypt Seccessfully!
+        File Size: 0x41162
+oad_stack_app_bin_len=3f100
+oad_app_bin_len=121b0
+f2 df c8 0c 47 08 6c 48 42 42 42 42 ff ff 0f 00 /**< @CREATE_FILE_SUCCESS */
+/**< @Download flash file:.\output\app\bk3633_app_merge_crc.bin
+/**< @OAD file :.\output\app\bk3633_app_stack_oad.bin,CRC = 0xff57ab44
+/**< @OAD file :.\output\app\bk3633_app_oad.bin,CRC = 0x0cc8dff2
+/**< @author <gang.cheng@bekencorp.com> */
+/**< @version v0.3 */
+".\obj\bk3633_app.axf" - 0 Error(s), 8 Warning(s).
+Build Time Elapsed:  00:00:05
+</pre>
+</body>
+</html>

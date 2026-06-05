@@ -1,0 +1,12 @@
+.\obj\sd.o: ..\..\src\driver\sd\sd.c
+.\obj\sd.o: ..\..\Src\driver\gpio\gpio.h
+.\obj\sd.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\obj\sd.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\obj\sd.o: ..\..\Src\driver\spi\spi.h
+.\obj\sd.o: ..\..\src\driver\uart\uart.h
+.\obj\sd.o: .\config\user_config.h
+.\obj\sd.o: ..\..\src\driver\uart2\uart2.h
+.\obj\sd.o: ..\..\src\driver\uart\uart.h
+.\obj\sd.o: ..\..\src\driver\timer\driver_timer.h
+.\obj\sd.o: ..\..\src\driver\sd\sd.h
+.\obj\sd.o: ..\..\src\mkfatimg\integer.h

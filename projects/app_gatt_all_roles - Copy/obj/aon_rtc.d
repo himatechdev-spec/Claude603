@@ -1,0 +1,16 @@
+.\obj\aon_rtc.o: ..\..\src\driver\aon_rtc\aon_rtc.c
+.\obj\aon_rtc.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\obj\aon_rtc.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\obj\aon_rtc.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\obj\aon_rtc.o: ..\..\src\driver\aon_rtc\aon_rtc.h
+.\obj\aon_rtc.o: .\config\user_config.h
+.\obj\aon_rtc.o: ..\..\src\driver\uart2\uart2.h
+.\obj\aon_rtc.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\obj\aon_rtc.o: ..\..\src\driver\uart\uart.h
+.\obj\aon_rtc.o: .\config\user_config.h
+.\obj\aon_rtc.o: ..\..\Src\header\BK3633_RegList.h
+.\obj\aon_rtc.o: ..\..\Src\driver\gpio\gpio.h
+.\obj\aon_rtc.o: .\app\api\system.h
+.\obj\aon_rtc.o: ..\..\src\mkfatimg\ff.h
+.\obj\aon_rtc.o: ..\..\src\mkfatimg\integer.h
+.\obj\aon_rtc.o: ..\..\src\mkfatimg\ffconf.h
